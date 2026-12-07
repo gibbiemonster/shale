@@ -1,13 +1,13 @@
 {
-  "name": "@blockarchitech/shale",
+  "name": "@gibbiemonster/shale",
   "private": false,
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "A React component library inspired by the Slate UI framework.",
-  "author": "blockarchitech",
+  "author": "gibbiemonster",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/blockarchitech/shale.git"
+    "url": "https://github.com/gibbiemonster/shale.git"
   },
   "keywords": [
     "react",

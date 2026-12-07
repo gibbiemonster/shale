@@ -14,6 +14,7 @@ import {
   Paragraph,
   ButtonRow,
   SubItem,
+  Modal,
 } from './components/shale';
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
   const [checkbox1, setCheckbox1] = useState(false);
   const [checkbox2, setCheckbox2] = useState(true);
   const [select1, setSelect1] = useState('major');
+  const [modalOpen, setModalOpen] = useState(false);
 
   return (
     <>
@@ -121,6 +123,26 @@ function App() {
             <Button variant="danger">Delete</Button>
             <Button>Save</Button>
           </ButtonRow>
+
+      <ItemContainer>
+        <ItemContainerHeader>Modal</ItemContainerHeader>
+        <ButtonContainer>
+          <Button onClick={() => setModalOpen(true)}>Open Modal</Button>
+        </ButtonContainer>
+      </ItemContainer>
+      <Modal
+        open={modalOpen}
+        onClose={() => setModalOpen(false)}
+        title="Confirm"
+        footer={
+          <ButtonRow>
+            <Button variant="secondary" onClick={() => setModalOpen(false)}>Cancel</Button>
+            <Button onClick={() => setModalOpen(false)}>Confirm</Button>
+          </ButtonRow>
+        }
+      >
+        Are you sure you want to continue?
+      </Modal>
     </>
   );
 }

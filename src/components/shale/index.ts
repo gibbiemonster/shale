@@ -4,6 +4,8 @@ export { default as Select } from './Select';
 export { default as DateInput } from './DateInput';
 export { default as Item } from './Item';
 export { default as SubItem } from './SubItem';
+export { default as Modal } from './Modal';
+export type { ModalProps } from './Modal';
 export { ShaleTheme } from './ShaleTheme';
 export { theme } from './theme';
 export type { Theme } from './theme';

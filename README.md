@@ -42,6 +42,20 @@ import { DateInput } from '@blockarchitech/shale';
 <DateInput />
 ```
 
+### Modal
+A dialog that closes on Escape or a backdrop click.
+```tsx
+import { Modal, Button } from '@blockarchitech/shale';
+<Modal
+  open={open}
+  onClose={() => setOpen(false)}
+  title="Confirm"
+  footer={<Button onClick={() => setOpen(false)}>OK</Button>}
+>
+  Are you sure?
+</Modal>
+```
+
 ### Paragraph
 A paragraph component for text blocks.
 ```tsx
